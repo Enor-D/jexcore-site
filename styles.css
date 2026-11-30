@@ -101,7 +101,7 @@ section[id],.client-band[id]{scroll-margin-top:84px}
 .fleet-band .fleet-caption .fleet-subtitle{display:block;margin:9px 0 0;max-width:740px;font-size:clamp(14px,1.16vw,16px);font-weight:450;line-height:1.5;color:var(--muted);letter-spacing:0;}
 .fleet-band .fleet-models{border-top:1px solid var(--line);border-bottom:1px solid var(--line);display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:center;gap:0;padding:0;}
 .fleet-band .fleet-models .fleet-model{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;min-height:108px;padding:18px 12px 18px 23px;white-space:nowrap;}
-.fleet-band .fleet-models .fleet-model strong{font-size:clamp(18px,1.8vw,25px);line-height:1.12;font-weight:850;letter-spacing:-.04em;color:var(--bronze);}
+.fleet-band .fleet-models .fleet-model strong{font-size:clamp(18px,1.8vw,25px);line-height:1.12;font-weight:850;letter-spacing:-.04em;color:#8a6a4a;}
 .fleet-band .fleet-models .fleet-model small{margin-top:7px;font-size:11px;line-height:1.2;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#768083;}
 .fleet-band .fleet-models .fleet-model:first-child{padding-left:0;}
 .fleet-band .fleet-models .fleet-model + .fleet-model{border-left:1px solid var(--line);}
