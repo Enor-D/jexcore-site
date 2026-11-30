@@ -91,110 +91,44 @@ section[id],.client-band[id]{scroll-margin-top:84px}
 @media(max-width:760px){.client-role{text-align:right}}
 
 
-.client-band-xl .fleet-strip{
-  margin-top:30px;
-  padding:32px 36px 28px;
-  grid-template-columns:1fr;
-  gap:23px;
-  background:#fff;
-}
-.client-band-xl .fleet-caption{
-  display:flex;
-  align-items:baseline;
-  justify-content:space-between;
-  flex-wrap:wrap;
-  gap:12px 28px;
-}
-.client-band-xl .fleet-caption h3{
-  margin:0;
-  font-size:clamp(21px,2vw,26px);
-  line-height:1.2;
-  color:#20292b;
-}
-.client-band-xl .fleet-models{
-  display:grid;
-  grid-template-columns:repeat(5,minmax(0,1fr));
-  align-items:center;
-  gap:16px 20px;
-}
-.client-band-xl .fleet-models span{
-  font-size:clamp(17px,1.55vw,21px);
-  font-weight:850;
-  letter-spacing:-.025em;
-  color:#20292b;
-  white-space:nowrap;
-}
-.client-band-xl .fleet-strip p{
-  grid-column:1/-1;
-  margin:0;
-  font-size:12px;
-  line-height:1.6;
-}
+/* Fleet band — 30 Nov 2026. Three previews use the existing brand palette. */
+.fleet-band{padding:66px 0 72px;border-bottom:1px solid var(--line);}
+.fleet-band .fleet-strip{margin:0;padding:0;border:0;background:transparent;display:block;}
+.fleet-band .fleet-caption{display:block;margin-bottom:28px;}
+
+
+.fleet-band .fleet-caption h3{font-size:clamp(34px,3.2vw,46px);font-weight:800;line-height:1.08;letter-spacing:-.052em;margin:0;color:var(--ink);}
+.fleet-band .fleet-caption .fleet-subtitle{display:block;margin:9px 0 0;max-width:740px;font-size:clamp(14px,1.16vw,16px);font-weight:450;line-height:1.5;color:var(--muted);letter-spacing:0;}
+.fleet-band .fleet-models{border-top:1px solid var(--line);border-bottom:1px solid var(--line);display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:center;gap:0;padding:0;}
+.fleet-band .fleet-models .fleet-model{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;min-height:108px;padding:18px 12px 18px 23px;white-space:nowrap;}
+.fleet-band .fleet-models .fleet-model strong{font-size:clamp(18px,1.8vw,25px);line-height:1.12;font-weight:850;letter-spacing:-.04em;color:var(--bronze);}
+.fleet-band .fleet-models .fleet-model small{margin-top:7px;font-size:11px;line-height:1.2;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#768083;}
+.fleet-band .fleet-models .fleet-model:first-child{padding-left:0;}
+.fleet-band .fleet-models .fleet-model + .fleet-model{border-left:1px solid var(--line);}
+/* Preview three-section alternation. Existing company section follows the fleet section. */
 @media(max-width:1050px){
-  .client-band-xl .fleet-models{grid-template-columns:repeat(3,minmax(0,1fr));}
+  .fleet-band .fleet-models{grid-template-columns:repeat(3,minmax(0,1fr));}
+  .fleet-band .fleet-models .fleet-model:nth-child(4){border-left:0;}
+  .fleet-band .fleet-models .fleet-model{min-height:88px;padding-left:14px;}
 }
 @media(max-width:760px){
-  .client-band-xl .fleet-strip{margin-top:22px;padding:24px 20px;gap:19px;}
-  .client-band-xl .fleet-caption{display:block;}
-  .client-band-xl .fleet-caption h3{font-size:23px;margin-top:10px;}
-  .client-band-xl .fleet-models{
-    grid-template-columns:repeat(2,minmax(0,1fr));
-    gap:16px 12px;
-    margin-top:0;
-  }
-  .client-band-xl .fleet-models span{font-size:18px;}
+  .fleet-band{padding:46px 0 55px;}
+  .fleet-band .fleet-caption{margin-bottom:25px;}
+  .fleet-band .fleet-caption h3{font-size:clamp(28px,7vw,36px);}
+  .fleet-band .fleet-caption .fleet-subtitle{font-size:14px;margin-top:9px;}
+  .fleet-band .fleet-models{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .fleet-band .fleet-models .fleet-model{min-height:74px;padding:14px 8px 14px 14px;}
+  .fleet-band .fleet-models .fleet-model strong{font-size:clamp(16px,4.5vw,21px);}
+  .fleet-band .fleet-models .fleet-model small{font-size:10px;margin-top:5px;}
+  .fleet-band .fleet-models .fleet-model:nth-child(odd){border-left:0;}
+  .fleet-band .fleet-models .fleet-model:nth-child(even){border-left:1px solid var(--line);}
+  .fleet-band .fleet-models .fleet-model:nth-child(n+3){border-top:1px solid var(--line);}
+  .fleet-band .fleet-models .fleet-model:first-child{padding-left:0;}
+  .fleet-band .fleet-models .fleet-model:last-child{grid-column:1 / -1;}
+  .fleet-band .fleet-models .fleet-model:last-child strong{font-size:clamp(17px,4.7vw,22px);}
 }
 
-/* 30 Nov 2026 — Fleet block hierarchy: same JexCore visual language, stronger title. */
-.client-band-xl .fleet-strip{
-  margin-top:30px;
-  padding:32px 36px 27px;
-  gap:22px;
-}
-.client-band-xl .fleet-caption{
-  display:block;
-}
-.client-band-xl .fleet-caption h3{
-  margin:0;
-  color:#20292b;
-  font-size:clamp(27px,2.5vw,34px);
-  font-weight:800;
-  letter-spacing:-.04em;
-  line-height:1.16;
-}
-.client-band-xl .fleet-caption .fleet-subtitle{
-  margin:9px 0 0;
-  font-size:clamp(14px,1.2vw,16px);
-  line-height:1.5;
-  font-weight:450;
-  color:#64706f;
-  letter-spacing:0;
-}
-.client-band-xl .fleet-english-eyebrow{
-  display:none;
-  margin-bottom:10px;
-}
-html[lang="en"] .client-band-xl .fleet-english-eyebrow{
-  display:block;
-}
-.client-band-xl .fleet-models{
-  border-top:1px solid #e2e4e0;
-  padding-top:21px;
-  gap:16px;
-}
-.client-band-xl .fleet-models span{
-  font-size:clamp(17px,1.55vw,21px);
-}
-.client-band-xl .fleet-strip .fleet-note{
-  margin:0;
-  font-size:11.5px;
-  color:#818a87;
-  line-height:1.6;
-}
-@media(max-width:760px){
-  .client-band-xl .fleet-strip{margin-top:22px;padding:24px 20px;gap:19px;}
-  .client-band-xl .fleet-caption h3{font-size:clamp(24px,6vw,29px);margin:0;}
-  .client-band-xl .fleet-caption .fleet-subtitle{font-size:14px;margin-top:7px;}
-  .client-band-xl .fleet-models{padding-top:18px;gap:16px 12px;}
-  .client-band-xl .fleet-models span{font-size:18px;}
-}
+/* OPTION B — paper clients → stone fleet → paper about */
+.client-band-xl{background:var(--paper);}
+.fleet-band{background:var(--stone);}
+.section-about{background:var(--paper);}

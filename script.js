@@ -20,7 +20,7 @@
     service1Title:'Diamond core drilling',service1Text:'HQ / NQ / BQ exploration drilling and programmes with tailored diameter, depth and core recovery requirements.',service1Tag:'CORE SERVICE · ACTIVE',
     service2Title:'Full-cycle project delivery',service2Text:'Mobilisation, logistics, field camps, technical support, core handling and daily operational reporting.',service2Tag:'EXISTING CAPABILITY',
     service3Title:'Reverse circulation drilling',service3Text:'Building our RC offering: selecting a rig and configuration for client programmes targeted for 2027.',service3Tag:'PLANNED CAPABILITY',
-    fleetHeading:'Drilling fleet',fleetTitle:'Equipment for a wide range of drilling programmes',fleetNote:'Models shown represent rigs within or being considered for the operating fleet. Availability and exact configuration are confirmed per project.',
+    fleetHeading:'Drilling fleet',fleetTitle:'Equipment for a wide range of drilling programmes',fleetMeta1:'Atlas Copco',fleetMeta2:'Turkey',fleetMeta3:'Terekalmaz',fleetMeta4:'Falcon',fleetMeta5:'China',
     hseTitle1:'Safety is not a slogan.',hseTitle2:'It is a system.',hseIntro:'In 2026, JexCore developed, approved and implemented a structured occupational, industrial and environmental safety framework. We communicate its scope without disclosing internal procedures.',
     hseStatMain:'controlled HSE documents and practical operational tools',statusImplemented:'IMPLEMENTED IN 2026',hseS1:'procedures',hseS2:'plans',hseS3:'programmes',hseS4:'registers',
     hseP1:'Risk management',hseP1Body:'Approved rules, document control, job preparation and risk-based workforce training.',
