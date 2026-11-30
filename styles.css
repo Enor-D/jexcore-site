@@ -89,3 +89,58 @@ section[id],.client-band[id]{scroll-margin-top:84px}
 @media(max-width:760px){.ss-status{font-size:10px;left:10px;top:10px}.ss-legend text{font-size:12px}}
 @media(prefers-reduced-motion:reduce){.ss-ping,.ss-sat,#ssBeams line{animation:none}}
 @media(max-width:760px){.client-role{text-align:right}}
+
+
+.client-band-xl .fleet-strip{
+  margin-top:30px;
+  padding:32px 36px 28px;
+  grid-template-columns:1fr;
+  gap:23px;
+  background:#fff;
+}
+.client-band-xl .fleet-caption{
+  display:flex;
+  align-items:baseline;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:12px 28px;
+}
+.client-band-xl .fleet-caption h3{
+  margin:0;
+  font-size:clamp(21px,2vw,26px);
+  line-height:1.2;
+  color:#20292b;
+}
+.client-band-xl .fleet-models{
+  display:grid;
+  grid-template-columns:repeat(5,minmax(0,1fr));
+  align-items:center;
+  gap:16px 20px;
+}
+.client-band-xl .fleet-models span{
+  font-size:clamp(17px,1.55vw,21px);
+  font-weight:850;
+  letter-spacing:-.025em;
+  color:#20292b;
+  white-space:nowrap;
+}
+.client-band-xl .fleet-strip p{
+  grid-column:1/-1;
+  margin:0;
+  font-size:12px;
+  line-height:1.6;
+}
+@media(max-width:1050px){
+  .client-band-xl .fleet-models{grid-template-columns:repeat(3,minmax(0,1fr));}
+}
+@media(max-width:760px){
+  .client-band-xl .fleet-strip{margin-top:22px;padding:24px 20px;gap:19px;}
+  .client-band-xl .fleet-caption{display:block;}
+  .client-band-xl .fleet-caption h3{font-size:23px;margin-top:10px;}
+  .client-band-xl .fleet-models{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:16px 12px;
+    margin-top:0;
+  }
+  .client-band-xl .fleet-models span{font-size:18px;}
+}
